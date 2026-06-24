@@ -22,7 +22,7 @@ export class OrderItem {
   )
   order!: Order;
 
-  @ManyToOne(() => MenuItem)
+  @ManyToOne(() => MenuItem, { eager: true })
   menuItem!: MenuItem;
 
   @Column()
